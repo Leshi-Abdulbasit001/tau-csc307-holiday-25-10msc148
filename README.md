@@ -23,3 +23,6 @@ Run: `cd <folder>`, then `flutter pub get` and `flutter run`.
 
 ### App 3: Expense tracker
 <img src="app3_expense_tracker/screenshots/home.png" width="250"> <img src="app3_expense_tracker/screenshots/add.png" width="250">
+
+### App 4: Notes and tasks
+<img src="app4_notes_app/screenshots/notes.png" width="250"> <img src="app4_notes_app/screenshots/new_note.png" width="250">
