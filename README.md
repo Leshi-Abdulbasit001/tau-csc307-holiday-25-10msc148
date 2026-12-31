@@ -21,3 +21,5 @@ Run: `cd <folder>`, then `flutter pub get` and `flutter run`.
 ### App 2: Converter and CGPA
 <img src="app2_unit_converter/screenshots/converter.png" width="250"> <img src="app2_unit_converter/screenshots/cgpa.png" width="250">
 
+### App 3: Expense tracker
+<img src="app3_expense_tracker/screenshots/home.png" width="250"> <img src="app3_expense_tracker/screenshots/add.png" width="250">
